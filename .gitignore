@@ -1,0 +1,6 @@
+# CIFAR-100 stays local; download it separately (see README.md).
+/datasets/
+
+# Generated Python and Jupyter caches.
+__pycache__/
+.ipynb_checkpoints/
